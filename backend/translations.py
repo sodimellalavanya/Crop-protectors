@@ -1,0 +1,797 @@
+# Multi-language support for the application
+# Supports: English, Hindi, Telugu, Tamil, Kannada
+
+TRANSLATIONS = {
+    "english": {
+        # App titles and headers
+        "app_title": "🌱 Crop Disease Detection System",
+        "subtitle": "Smart Agriculture for Better Farming",
+        "dashboard_title": "🌱 Farmer Dashboard",
+        "registration_header": "🧑‍🌾 Farmer Registration",
+        "login_header": "🔑 Login",
+        "signup_header": "📝 Sign Up",
+        "prediction_header": "🔮 Predict Crop Disease",
+        "history_header": "📜 Prediction History",
+        "profile_header": "👤 Update Profile",
+        "about_header": "ℹ️ About the System",
+        
+        # Authentication
+        "welcome_back": "Welcome Back!",
+        "create_account": "Create Your Account",
+        "email": "📧 Email",
+        "password": "🔒 Password",
+        "login_button": "Login",
+        "logout_button": "🚪 Logout",
+        "full_name": "👤 Full Name",
+        "mobile_number": "📱 Contact Number",
+        "email_id": "📧 Email",
+        "confirm_password": "🔒 Confirm Password",
+        "select_crop": "🌾 Select Your Crop",
+        "register_button": "Register & Train Model",
+        
+        # Dashboard
+        "welcome": "👋 Welcome",
+        "profile": "👤 Profile",
+        "statistics": "📊 Statistics",
+        "quick_actions": "🚀 Quick Actions",
+        "total_predictions": "Total Predictions",
+        "model_status": "Model Status",
+        "trained": "✅ Trained",
+        "pending": "⏳ Pending",
+        "recent_predictions": "📈 Recent Predictions",
+        "no_predictions": "📭 No predictions yet. Start by predicting your first crop disease!",
+        
+        # Navigation
+        "navigation": "Navigation",
+        "dashboard_nav": "📊 Dashboard",
+        "predict_nav": "🔮 Predict Disease",
+        "history_nav": "📜 History",
+        "profile_nav": "👤 Update Profile",
+        "about_nav": "ℹ️ About",
+        
+        # Prediction
+        "upload_image": "Upload Image",
+        "capture_image": "Capture Image",
+        "analyze_image": "🔍 Analyze Image",
+        "analyzing": "🔬 Analyzing image...",
+        "validating_image": "🔍 Step 1/3: Validating image...",
+        "loading_database": "🔍 Step 2/3: Loading disease database...",
+        "running_prediction": "🔍 Step 3/3: Running AI prediction...",
+        "image_validated": "✅ Image validated",
+        "prediction_result": "📊 Prediction Result",
+        "prediction_saved": "✅ Prediction saved to history!",
+        "low_confidence": "⚠️ Low Confidence Prediction",
+        "uncertain_prediction": "⚠️ Uncertain Prediction",
+        "top_prediction": "Top Prediction",
+        "confidence_score": "Confidence",
+        "uncertainty_score": "Uncertainty Score",
+        "recommendation": "Recommendation",
+        "top_3_predictions": "Top 3 Predictions",
+        "alternative_predictions": "🔍 View Alternative Predictions",
+        "technical_details": "🔧 Technical Details",
+        "validation_metrics": "Validation Metrics",
+        "green_content": "Green content",
+        "skin_tone_content": "Skin tone content",
+        "edge_density": "Edge density",
+        "color_variance": "Color variance",
+        "focus_score": "Focus score",
+        "background_clutter": "Background clutter",
+        "center_focus_ratio": "Center focus ratio",
+        "checks_passed": "Checks passed",
+        "overall_confidence": "Overall confidence",
+        
+        # Disease information
+        "disease_type": "Disease Type",
+        "cause": "Cause",
+        "symptoms": "Symptoms",
+        "treatment": "Treatment Recommendations",
+        "prevention": "Prevention Measures",
+        "organic_treatment": "🌿 Organic Treatment",
+        "chemical_treatment": "🧪 Chemical Treatment",
+        "visual_explanation": "🔍 Visual Explanation",
+        "heatmap_explanation": "Heatmap showing which parts of the image influenced the prediction",
+        
+        # Profile
+        "edit_information": "Edit Your Information",
+        "email_cannot_change": "📧 Email cannot be changed for security reasons.",
+        "update_profile": "💾 Update Profile",
+        "profile_updated": "✅ Profile updated successfully!",
+        "new_crop_warning": "⚠️ New crop selected! Model training may be required.",
+        
+        # History
+        "total_predictions_count": "Total Predictions",
+        "prediction_number": "#",
+        "crop": "Crop",
+        "prediction": "Prediction",
+        "confidence": "Confidence",
+        "timestamp": "Timestamp",
+        "details": "Details",
+        "confidence_score_full": "Confidence Score",
+        "no_history": "📭 No prediction history available. Start by making your first prediction!",
+        
+        # About
+        "about_system": "🌱 Crop Disease Detection System",
+        "system_description": "This intelligent system helps farmers detect crop diseases early using advanced machine learning technology.",
+        "key_features": "🎯 Key Features",
+        "secure_auth": "🔐 Secure Authentication",
+        "ai_detection": "🤖 AI-Powered Detection",
+        "prediction_history": "📊 Prediction History",
+        "profile_management": "👤 Profile Management",
+        "mobile_friendly": "📱 Mobile Friendly",
+        "how_it_works": "🔬 How It Works",
+        "supported_crops": "🌾 Supported Crops",
+        "technology_stack": "💡 Technology Stack",
+        "support": "📞 Support",
+        "copyright": "© 2024 Crop Disease Detection System | Empowering Farmers with AI",
+        
+        # Error messages
+        "invalid_credentials": "❌ Invalid email or password!",
+        "fill_all_fields": "⚠️ Please fill in all fields!",
+        "passwords_no_match": "❌ Passwords do not match!",
+        "password_too_short": "❌ Password must be at least 6 characters!",
+        "email_already_registered": "❌ Email already registered! Please use a different email.",
+        "model_not_found": "❌ Model not found! Please contact support.",
+        "no_disease_classes": "❌ No disease classes found for this crop!",
+        "prediction_failed": "❌ Prediction failed",
+        "update_failed": "❌ Update failed",
+        "registration_failed": "❌ Registration failed",
+        "no_crops_found": "❌ No crops found in dataset!",
+        
+        # Success messages
+        "registration_successful": "✅ Registration successful for",
+        "model_trained_success": "🎉 Student model trained successfully!",
+        "model_ready": "🎉 Student model is ready!",
+        "model_already_exists": "🎉 Model already exists and is ready to use!",
+        "please_login": "👉 Please login to access your dashboard.",
+        
+        # Validation messages
+        "image_validation_failed": "❌ Image Validation Failed",
+        "invalid_image_detected": "⚠️ Invalid Image Detected",
+        "image_not_plant_leaf": "The uploaded image doesn't appear to be a crop leaf. Please ensure:",
+        "ensure_plant_leaf": "✓ Image shows a plant leaf (preferably with green color)",
+        "ensure_clear_image": "✓ Image is clear and well-lit",
+        "ensure_leaf_frame": "✓ Leaf takes up most of the frame",
+        "ensure_no_objects": "✓ Image is not of humans, animals, or other objects",
+        
+        # Language selection
+        "select_language": "Select Language / भाषा चुनें / భాష ఎంచుకోండి / மொழியைத் தேர்ந்தெடுக்கவும் / ಭಾಷೆಯನ್ನು ಆಯ್ಕೆಮಾಡಿ",
+        "language": "Language"
+    },
+    "hindi": {
+        # App titles and headers
+        "app_title": "🌱 फसल रोग पहचान प्रणाली",
+        "subtitle": "बेहतर खेती के लिए स्मार्ट कृषि",
+        "dashboard_title": "🌱 किसान डैशबोर्ड",
+        "registration_header": "🧑‍🌾 किसान पंजीकरण",
+        "login_header": "🔑 लॉगिन",
+        "signup_header": "📝 साइन अप",
+        "prediction_header": "🔮 फसल रोग की भविष्यवाणी",
+        "history_header": "📜 भविष्यवाणी इतिहास",
+        "profile_header": "👤 प्रोफाइल अपडेट",
+        "about_header": "ℹ️ सिस्टम के बारे में",
+        
+        # Authentication
+        "welcome_back": "वापस स्वागत है!",
+        "create_account": "अपना खाता बनाएं",
+        "email": "📧 ईमेल",
+        "password": "🔒 पासवर्ड",
+        "login_button": "लॉगिन",
+        "logout_button": "🚪 लॉगआउट",
+        "full_name": "👤 पूरा नाम",
+        "mobile_number": "📱 संपर्क नंबर",
+        "email_id": "📧 ईमेल",
+        "confirm_password": "🔒 पासवर्ड की पुष्टि करें",
+        "select_crop": "🌾 अपनी फसल चुनें",
+        "register_button": "पंजीकरण करें और मॉडल प्रशिक्षित करें",
+        
+        # Dashboard
+        "welcome": "👋 स्वागत है",
+        "profile": "👤 प्रोफाइल",
+        "statistics": "📊 आंकड़े",
+        "quick_actions": "🚀 त्वरित कार्य",
+        "total_predictions": "कुल भविष्यवाणियां",
+        "model_status": "मॉडल स्थिति",
+        "trained": "✅ प्रशिक्षित",
+        "pending": "⏳ लंबित",
+        "recent_predictions": "📈 हाल की भविष्यवाणियां",
+        "no_predictions": "📭 अभी तक कोई भविष्यवाणी नहीं। अपनी पहली फसल रोग भविष्यवाणी से शुरुआत करें!",
+        
+        # Navigation
+        "navigation": "नेविगेशन",
+        "dashboard_nav": "📊 डैशबोर्ड",
+        "predict_nav": "🔮 रोग भविष्यवाणी",
+        "history_nav": "📜 इतिहास",
+        "profile_nav": "👤 प्रोफाइल अपडेट",
+        "about_nav": "ℹ️ के बारे में",
+        
+        # Prediction
+        "upload_image": "छवि अपलोड करें",
+        "capture_image": "छवि कैप्चर करें",
+        "analyze_image": "🔍 छवि का विश्लेषण करें",
+        "analyzing": "🔬 छवि का विश्लेषण हो रहा है...",
+        "validating_image": "🔍 चरण 1/3: छवि का सत्यापन...",
+        "loading_database": "🔍 चरण 2/3: रोग डेटाबेस लोड हो रहा है...",
+        "running_prediction": "🔍 चरण 3/3: एआई भविष्यवाणी चल रही है...",
+        "image_validated": "✅ छवि सत्यापित",
+        "prediction_result": "📊 भविष्यवाणी परिणाम",
+        "prediction_saved": "✅ भविष्यवाणी इतिहास में सहेजी गई!",
+        "low_confidence": "⚠️ कम विश्वास भविष्यवाणी",
+        "uncertain_prediction": "⚠️ अनिश्चित भविष्यवाणी",
+        "top_prediction": "शीर्ष भविष्यवाणी",
+        "confidence_score": "विश्वास",
+        "uncertainty_score": "अनिश्चितता स्कोर",
+        "recommendation": "सिफारिश",
+        "top_3_predictions": "शीर्ष 3 भविष्यवाणियां",
+        "alternative_predictions": "🔍 वैकल्पिक भविष्यवाणियां देखें",
+        "technical_details": "🔧 तकनीकी विवरण",
+        "validation_metrics": "सत्यापन मेट्रिक्स",
+        "green_content": "हरा सामग्री",
+        "skin_tone_content": "त्वचा टोन सामग्री",
+        "edge_density": "किनारा घनत्व",
+        "color_variance": "रंग भिन्नता",
+        "focus_score": "फोकस स्कोर",
+        "background_clutter": "पृष्ठभूमि अव्यवस्था",
+        "center_focus_ratio": "केंद्र फोकस अनुपात",
+        "checks_passed": "जांच पास",
+        "overall_confidence": "समग्र विश्वास",
+        
+        # Disease information
+        "disease_type": "रोग का प्रकार",
+        "cause": "कारण",
+        "symptoms": "लक्षण",
+        "treatment": "उपचार सिफारिशें",
+        "prevention": "रोकथाम उपाय",
+        "organic_treatment": "🌿 जैविक उपचार",
+        "chemical_treatment": "🧪 रासायनिक उपचार",
+        "visual_explanation": "🔍 दृश्य स्पष्टीकरण",
+        "heatmap_explanation": "हीटमैप दिखा रहा है कि छवि के कौन से हिस्से ने भविष्यवाणी को प्रभावित किया",
+        
+        # Profile
+        "edit_information": "अपनी जानकारी संपादित करें",
+        "email_cannot_change": "📧 सुरक्षा कारणों से ईमेल नहीं बदला जा सकता।",
+        "update_profile": "💾 प्रोफाइल अपडेट करें",
+        "profile_updated": "✅ प्रोफाइल सफलतापूर्वक अपडेट हो गई!",
+        "new_crop_warning": "⚠️ नई फसल चुनी गई! मॉडल प्रशिक्षण की आवश्यकता हो सकती है।",
+        
+        # History
+        "total_predictions_count": "कुल भविष्यवाणियां",
+        "prediction_number": "#",
+        "crop": "फसल",
+        "prediction": "भविष्यवाणी",
+        "confidence": "विश्वास",
+        "timestamp": "समय",
+        "details": "विवरण",
+        "confidence_score_full": "विश्वास स्कोर",
+        "no_history": "📭 कोई भविष्यवाणी इतिहास उपलब्ध नहीं। अपनी पहली भविष्यवाणी करके शुरुआत करें!",
+        
+        # About
+        "about_system": "🌱 फसल रोग पहचान प्रणाली",
+        "system_description": "यह बुद्धिमान प्रणाली किसानों को उन्नत मशीन लर्निंग तकनीक का उपयोग करके फसल रोगों का जल्दी पता लगाने में मदद करती है।",
+        "key_features": "🎯 मुख्य विशेषताएं",
+        "secure_auth": "🔐 सुरक्षित प्रमाणीकरण",
+        "ai_detection": "🤖 एआई-संचालित पहचान",
+        "prediction_history": "📊 भविष्यवाणी इतिहास",
+        "profile_management": "👤 प्रोफाइल प्रबंधन",
+        "mobile_friendly": "📱 मोबाइल अनुकूल",
+        "how_it_works": "🔬 यह कैसे काम करता है",
+        "supported_crops": "🌾 समर्थित फसलें",
+        "technology_stack": "💡 तकनीक स्टैक",
+        "support": "📞 सहायता",
+        "copyright": "© 2024 फसल रोग पहचान प्रणाली | एआई के साथ किसानों को सशक्त बनाना",
+        
+        # Error messages
+        "invalid_credentials": "❌ अमान्य ईमेल या पासवर्ड!",
+        "fill_all_fields": "⚠️ कृपया सभी फ़ील्ड भरें!",
+        "passwords_no_match": "❌ पासवर्ड मेल नहीं खाते!",
+        "password_too_short": "❌ पासवर्ड कम से कम 6 अक्षर का होना चाहिए!",
+        "email_already_registered": "❌ ईमेल पहले से पंजीकृत है! कृपया एक अलग ईमेल का उपयोग करें।",
+        "model_not_found": "❌ मॉडल नहीं मिला! कृपया सहायता से संपर्क करें।",
+        "no_disease_classes": "❌ इस फसल के लिए कोई रोग वर्ग नहीं मिला!",
+        "prediction_failed": "❌ भविष्यवाणी विफल",
+        "update_failed": "❌ अपडेट विफल",
+        "registration_failed": "❌ पंजीकरण विफल",
+        "no_crops_found": "❌ डेटासेट में कोई फसल नहीं मिली!",
+        
+        # Success messages
+        "registration_successful": "✅ के लिए सफलतापूर्वक पंजीकृत",
+        "model_trained_success": "🎉 छात्र मॉडल सफलतापूर्वक प्रशिक्षित!",
+        "model_ready": "🎉 छात्र मॉडल तैयार है!",
+        "model_already_exists": "🎉 मॉडल पहले से मौजूद है और उपयोग के लिए तैयार है!",
+        "please_login": "👉 कृपया अपने डैशबोर्ड तक पहुंचने के लिए लॉगिन करें।",
+        
+        # Validation messages
+        "image_validation_failed": "❌ छवि सत्यापन विफल",
+        "invalid_image_detected": "⚠️ अमान्य छवि का पता चला",
+        "image_not_plant_leaf": "अपलोड की गई छवि फसल के पत्ते जैसी नहीं लगती। कृपया सुनिश्चित करें:",
+        "ensure_plant_leaf": "✓ छवि में पौधे का पत्ता दिखाई दे (अधिमानतः हरे रंग के साथ)",
+        "ensure_clear_image": "✓ छवि स्पष्ट और अच्छी तरह से रोशन है",
+        "ensure_leaf_frame": "✓ पत्ता फ्रेम का अधिकांश हिस्सा लेता है",
+        "ensure_no_objects": "✓ छवि मनुष्यों, जानवरों या अन्य वस्तुओं की नहीं है",
+        
+        # Language selection
+        "select_language": "भाषा चुनें",
+        "language": "भाषा"
+    },
+    "telugu": {
+        # App titles and headers
+        "app_title": "🌱 పంట వ్యాధి గుర్తింపు వ్యవస్థ",
+        "subtitle": "మెరుగైన వ్యవసాయం కోసం స్మార్ట్ వ్యవసాయం",
+        "dashboard_title": "🌱 రైతు డ్యాష్‌బోర్డ్",
+        "registration_header": "🧑‍🌾 రైతు నమోదు",
+        "login_header": "🔑 లాగిన్",
+        "signup_header": "📝 సైన్ అప్",
+        "prediction_header": "🔮 పంట వ్యాధి అంచనా",
+        "history_header": "📜 అంచనా చరిత్ర",
+        "profile_header": "👤 ప్రొఫైల్ నవీకరణ",
+        "about_header": "ℹ️ వ్యవస్థ గురించి",
+        
+        # Authentication
+        "welcome_back": "మళ్లీ స్వాగతం!",
+        "create_account": "మీ ఖాతాను సృష్టించండి",
+        "email": "📧 ఇమెయిల్",
+        "password": "🔒 పాస్‌వర్డ్",
+        "login_button": "లాగిన్",
+        "logout_button": "🚪 లాగ్‌అవుట్",
+        "full_name": "👤 పూర్తి పేరు",
+        "mobile_number": "📱 సంప్రదింపు నంబర్",
+        "email_id": "📧 ఇమెయిల్",
+        "confirm_password": "🔒 పాస్‌వర్డ్‌ను నిర్ధారించండి",
+        "select_crop": "🌾 మీ పంటను ఎంచుకోండి",
+        "register_button": "నమోదు చేసి మోడల్‌ను శిక్షణ ఇవ్వండి",
+        
+        # Dashboard
+        "welcome": "👋 స్వాగతం",
+        "profile": "👤 ప్రొఫైల్",
+        "statistics": "📊 గణాంకాలు",
+        "quick_actions": "🚀 త్వరిత చర్యలు",
+        "total_predictions": "మొత్తం అంచనాలు",
+        "model_status": "మోడల్ స్థితి",
+        "trained": "✅ శిక్షణ పొందింది",
+        "pending": "⏳ పెండింగ్‌లో",
+        "recent_predictions": "📈 ఇటీవలి అంచనాలు",
+        "no_predictions": "📭 ఇంకా అంచనాలు లేవు. మీ మొదటి పంట వ్యాధి అంచనా తో ప్రారంభించండి!",
+        
+        # Navigation
+        "navigation": "నావిగేషన్",
+        "dashboard_nav": "📊 డ్యాష్‌బోర్డ్",
+        "predict_nav": "🔮 వ్యాధి అంచనా",
+        "history_nav": "📜 చరిత్ర",
+        "profile_nav": "👤 ప్రొఫైల్ నవీకరణ",
+        "about_nav": "ℹ️ గురించి",
+        
+        # Prediction
+        "upload_image": "చిత్రాన్ని అప్‌లోడ్ చేయండి",
+        "capture_image": "చిత్రాన్ని క్యాప్చర్ చేయండి",
+        "analyze_image": "🔍 చిత్రాన్ని విశ్లేషించండి",
+        "analyzing": "🔬 చిత్రాన్ని విశ్లేషిస్తోంది...",
+        "validating_image": "🔍 దశ 1/3: చిత్రాన్ని ధృవీకరిస్తోంది...",
+        "loading_database": "🔍 దశ 2/3: వ్యాధి డేటాబేస్ లోడ్ అవుతోంది...",
+        "running_prediction": "🔍 దశ 3/3: AI అంచనా నడుస్తోంది...",
+        "image_validated": "✅ చిత్రం ధృవీకరించబడింది",
+        "prediction_result": "📊 అంచనా ఫలితం",
+        "prediction_saved": "✅ అంచనా చరిత్రలో సేవ్ చేయబడింది!",
+        "low_confidence": "⚠️ తక్కువ విశ్వసనీయత అంచనా",
+        "uncertain_prediction": "⚠️ అనిశ్చిత అంచనా",
+        "top_prediction": "టాప్ అంచనా",
+        "confidence_score": "విశ్వసనీయత",
+        "uncertainty_score": "అనిశ్చితత స్కోర్",
+        "recommendation": "సిఫార్సు",
+        "top_3_predictions": "టాప్ 3 అంచనాలు",
+        "alternative_predictions": "🔍 ప్రత్యామ్నాయ అంచనాలను చూడండి",
+        "technical_details": "🔧 సాంకేతిక వివరాలు",
+        "validation_metrics": "ధృవీకరణ మెట్రిక్స్",
+        "green_content": "ఆకుపచ్చ కంటెంట్",
+        "skin_tone_content": "చర్మ టోన్ కంటెంట్",
+        "edge_density": "ఎడ్జ్ సాంద్రత",
+        "color_variance": "రంగు వైవిధ్యం",
+        "focus_score": "ఫోకస్ స్కోర్",
+        "background_clutter": "బ్యాక్‌గ్రౌండ్ క్లటర్",
+        "center_focus_ratio": "కేంద్ర ఫోకస్ నిష్పత్తి",
+        "checks_passed": "తనిఖీలు పాస్",
+        "overall_confidence": "మొత్తం విశ్వసనీయత",
+        
+        # Disease information
+        "disease_type": "వ్యాధి రకం",
+        "cause": "కారణం",
+        "symptoms": "లక్షణాలు",
+        "treatment": "చికిత్స సిఫార్సులు",
+        "prevention": "నివారణ చర్యలు",
+        "organic_treatment": "🌿 సేంద్రీయ చికిత్స",
+        "chemical_treatment": "🧪 రసాయన చికిత్స",
+        "visual_explanation": "🔍 దృశ్య వివరణ",
+        "heatmap_explanation": "చిత్రంలో ఏ భాగాలు అంచనాను ప్రభావితం చేశాయో చూపించే హీట్‌మ్యాప్",
+        
+        # Profile
+        "edit_information": "మీ సమాచారాన్ని సవరించండి",
+        "email_cannot_change": "📧 భద్రతా కారణాల వల్ల ఇమెయిల్ మార్చలేరు.",
+        "update_profile": "💾 ప్రొఫైల్‌ను నవీకరించండి",
+        "profile_updated": "✅ ప్రొఫైల్ విజయవంతంగా నవీకరించబడింది!",
+        "new_crop_warning": "⚠️ కొత్త పంట ఎంచుకోబడింది! మోడల్ శిక్షణ అవసరం కావచ్చు.",
+        
+        # History
+        "total_predictions_count": "మొత్తం అంచనాలు",
+        "prediction_number": "#",
+        "crop": "పంట",
+        "prediction": "అంచనా",
+        "confidence": "విశ్వసనీయత",
+        "timestamp": "సమయం",
+        "details": "వివరాలు",
+        "confidence_score_full": "విశ్వసనీయత స్కోర్",
+        "no_history": "📭 అంచనా చరిత్ర అందుబాటులో లేదు. మీ మొదటి అంచనా చేసి ప్రారంభించండి!",
+        
+        # About
+        "about_system": "🌱 పంట వ్యాధి గుర్తింపు వ్యవస్థ",
+        "system_description": "ఈ తెలివైన వ్యవస్థ రైతులకు అధునాతన మెషిన్ లెర్నింగ్ సాంకేతికతను ఉపయోగించి పంట వ్యాధులను త్వరగా గుర్తించడంలో సహాయపడుతుంది.",
+        "key_features": "🎯 ముఖ్య లక్షణాలు",
+        "secure_auth": "🔐 సురక్షిత ప్రమాణీకరణ",
+        "ai_detection": "🤖 AI-నడిచే గుర్తింపు",
+        "prediction_history": "📊 అంచనా చరిత్ర",
+        "profile_management": "👤 ప్రొఫైల్ నిర్వహణ",
+        "mobile_friendly": "📱 మొబైల్ స్నేహపూర్వక",
+        "how_it_works": "🔬 ఇది ఎలా పనిచేస్తుంది",
+        "supported_crops": "🌾 మద్దతు ఉన్న పంటలు",
+        "technology_stack": "💡 సాంకేతిక స్టాక్",
+        "support": "📞 మద్దతు",
+        "copyright": "© 2024 పంట వ్యాధి గుర్తింపు వ్యవస్థ | AIతో రైతులను శక్తివంతం చేయడం",
+        
+        # Error messages
+        "invalid_credentials": "❌ చెల్లని ఇమెయిల్ లేదా పాస్‌వర్డ్!",
+        "fill_all_fields": "⚠️ దయచేసి అన్ని ఫీల్డ్‌లను పూరించండి!",
+        "passwords_no_match": "❌ పాస్‌వర్డ్‌లు సరిపోవు!",
+        "password_too_short": "❌ పాస్‌వర్డ్ కనీసం 6 అక్షరాలుగా ఉండాలి!",
+        "email_already_registered": "❌ ఇమెయిల్ ఇప్పటికే నమోదు చేయబడింది! దయచేసి వేరే ఇమెయిల్ ఉపయోగించండి.",
+        "model_not_found": "❌ మోడల్ కనుగొనబడలేదు! దయచేసి మద్దతుతో సంప్రదించండి.",
+        "no_disease_classes": "❌ ఈ పంటకు వ్యాధి తరగతులు కనుగొనబడలేదు!",
+        "prediction_failed": "❌ అంచనా విఫలమైంది",
+        "update_failed": "❌ నవీకరణ విఫలమైంది",
+        "registration_failed": "❌ నమోదు విఫలమైంది",
+        "no_crops_found": "❌ డేటాసెట్‌లో పంటలు కనుగొనబడలేదు!",
+        
+        # Success messages
+        "registration_successful": "✅ విజయవంతంగా నమోదు చేయబడింది",
+        "model_trained_success": "🎉 స్టూడెంట్ మోడల్ విజయవంతంగా శిక్షణ పొందింది!",
+        "model_ready": "🎉 స్టూడెంట్ మోడల్ సిద్ధంగా ఉంది!",
+        "model_already_exists": "🎉 మోడల్ ఇప్పటికే ఉంది మరియు ఉపయోగానికి సిద్ధంగా ఉంది!",
+        "please_login": "👉 దయచేసి మీ డ్యాష్‌బోర్డ్‌కు ప్రవేశించడానికి లాగిన్ చేయండి.",
+        
+        # Validation messages
+        "image_validation_failed": "❌ చిత్ర ధృవీకరణ విఫలమైంది",
+        "invalid_image_detected": "⚠️ చెల్లని చిత్రం గుర్తించబడింది",
+        "image_not_plant_leaf": "అప్‌లోడ్ చేయబడిన చిత్రం పంట ఆకు లాగా కనిపించడం లేదు. దయచేసి నిర్ధారించండి:",
+        "ensure_plant_leaf": "✓ చిత్రంలో మొక్క ఆకు కనిపిస్తుంది (ఆకుపచ్చ రంగుతో)",
+        "ensure_clear_image": "✓ చిత్రం స్పష్టంగా మరియు బాగా వెలుతురులో ఉంది",
+        "ensure_leaf_frame": "✓ ఆకు ఫ్రేమ్‌లో ఎక్కువ భాగాన్ని తీసుకుంటుంది",
+        "ensure_no_objects": "✓ చిత్రం మనుషులు, జంతువులు లేదా ఇతర వస్తువులది కాదు",
+        
+        # Language selection
+        "select_language": "భాషను ఎంచుకోండి",
+        "language": "భాష"
+    },
+    "tamil": {
+        # App titles and headers
+        "app_title": "🌱 பயிர் நோய் கண்டறிதல் அமைப்பு",
+        "subtitle": "சிறந்த விவசாயத்திற்கான ஸ்மார்ட் விவசாயம்",
+        "dashboard_title": "🌱 விவசாயி டாஷ்போர்டு",
+        "registration_header": "🧑‍🌾 விவசாயி பதிவு",
+        "login_header": "🔑 உள்நுழைவு",
+        "signup_header": "📝 பதிவு செய்தல்",
+        "prediction_header": "🔮 பயிர் நோய் கணிப்பு",
+        "history_header": "📜 கணிப்பு வரலாறு",
+        "profile_header": "👤 சுயவிவர புதுப்பிப்பு",
+        "about_header": "ℹ️ அமைப்பு பற்றி",
+        
+        # Authentication
+        "welcome_back": "மீண்டும் வரவேற்கிறோம்!",
+        "create_account": "உங்கள் கணக்கை உருவாக்கவும்",
+        "email": "📧 மின்னஞ்சல்",
+        "password": "🔒 கடவுச்சொல்",
+        "login_button": "உள்நுழைவு",
+        "logout_button": "🚪 வெளியேறு",
+        "full_name": "👤 முழு பெயர்",
+        "mobile_number": "📱 தொடர்பு எண்",
+        "email_id": "📧 மின்னஞ்சல்",
+        "confirm_password": "🔒 கடவுச்சொல்லை உறுதிப்படுத்தவும்",
+        "select_crop": "🌾 உங்கள் பயிரைத் தேர்ந்தெடுக்கவும்",
+        "register_button": "பதிவு செய்து மாதிரியைப் பயிற்றுவிக்கவும்",
+        
+        # Dashboard
+        "welcome": "👋 வரவேற்கிறோம்",
+        "profile": "👤 சுயவிவரம்",
+        "statistics": "📊 புள்ளிவிவரங்கள்",
+        "quick_actions": "🚀 விரைவு செயல்கள்",
+        "total_predictions": "மொத்த கணிப்புகள்",
+        "model_status": "மாதிரி நிலை",
+        "trained": "✅ பயிற்சி பெற்றது",
+        "pending": "⏳ நிலுவையில்",
+        "recent_predictions": "📈 சமீபத்திய கணிப்புகள்",
+        "no_predictions": "📭 இதுவரை கணிப்புகள் இல்லை. உங்கள் முதல் பயிர் நோய் கணிப்புடன் தொடங்கவும்!",
+        
+        # Navigation
+        "navigation": "வழிசெலுத்தல்",
+        "dashboard_nav": "📊 டாஷ்போர்டு",
+        "predict_nav": "🔮 நோய் கணிப்பு",
+        "history_nav": "📜 வரலாறு",
+        "profile_nav": "👤 சுயவிவர புதுப்பிப்பு",
+        "about_nav": "ℹ️ பற்றி",
+        
+        # Prediction
+        "upload_image": "படத்தை பதிவேற்றவும்",
+        "capture_image": "படம் எடுக்கவும்",
+        "analyze_image": "🔍 படத்தை பகுப்பாய்வு செய்யவும்",
+        "analyzing": "🔬 படத்தை பகுப்பாய்வு செய்கிறது...",
+        "validating_image": "🔍 படி 1/3: படத்தை சரிபார்க்கிறது...",
+        "loading_database": "🔍 படி 2/3: நோய் தரவுத்தளத்தை ஏற்றுகிறது...",
+        "running_prediction": "🔍 படி 3/3: AI கணிப்பு இயங்குகிறது...",
+        "image_validated": "✅ படம் சரிபார்க்கப்பட்டது",
+        "prediction_result": "📊 கணிப்பு முடிவு",
+        "prediction_saved": "✅ கணிப்பு வரலாற்றில் சேமிக்கப்பட்டது!",
+        "low_confidence": "⚠️ குறைந்த நம்பிக்கை கணிப்பு",
+        "uncertain_prediction": "⚠️ நிச்சயமற்ற கணிப்பு",
+        "top_prediction": "முதன்மை கணிப்பு",
+        "confidence_score": "நம்பிக்கை",
+        "uncertainty_score": "நிச்சயமற்ற தன்மை மதிப்பெண்",
+        "recommendation": "பரிந்துரை",
+        "top_3_predictions": "முதல் 3 கணிப்புகள்",
+        "alternative_predictions": "🔍 மாற்று கணிப்புகளைப் பார்க்கவும்",
+        "technical_details": "🔧 தொழில்நுட்ப விவரங்கள்",
+        "validation_metrics": "சரிபார்ப்பு அளவீடுகள்",
+        "green_content": "பச்சை உள்ளடக்கம்",
+        "skin_tone_content": "தோல் நிற உள்ளடக்கம்",
+        "edge_density": "விளிம்பு அடர்த்தி",
+        "color_variance": "நிற மாறுபாடு",
+        "focus_score": "கவனம் மதிப்பெண்",
+        "background_clutter": "பின்னணி குழப்பம்",
+        "center_focus_ratio": "மைய கவன விகிதம்",
+        "checks_passed": "சரிபார்ப்புகள் தேர்ச்சி",
+        "overall_confidence": "மொத்த நம்பிக்கை",
+        
+        # Disease information
+        "disease_type": "நோய் வகை",
+        "cause": "காரணம்",
+        "symptoms": "அறிகுறிகள்",
+        "treatment": "சிகிச்சை பரிந்துரைகள்",
+        "prevention": "தடுப்பு நடவடிக்கைகள்",
+        "organic_treatment": "🌿 கரிம சிகிச்சை",
+        "chemical_treatment": "🧪 இரசாயன சிகிச்சை",
+        "visual_explanation": "🔍 காட்சி விளக்கம்",
+        "heatmap_explanation": "படத்தின் எந்த பகுதிகள் கணிப்பை பாதித்தன என்பதைக் காட்டும் வெப்ப வரைபடம்",
+        
+        # Profile
+        "edit_information": "உங்கள் தகவலைத் திருத்தவும்",
+        "email_cannot_change": "📧 பாதுகாப்பு காரணங்களுக்காக மின்னஞ்சலை மாற்ற முடியாது.",
+        "update_profile": "💾 சுயவிவரத்தை புதுப்பிக்கவும்",
+        "profile_updated": "✅ சுயவிவரம் வெற்றிகரமாக புதுப்பிக்கப்பட்டது!",
+        "new_crop_warning": "⚠️ புதிய பயிர் தேர்ந்தெடுக்கப்பட்டது! மாதிரி பயிற்சி தேவைப்படலாம்.",
+        
+        # History
+        "total_predictions_count": "மொத்த கணிப்புகள்",
+        "prediction_number": "#",
+        "crop": "பயிர்",
+        "prediction": "கணிப்பு",
+        "confidence": "நம்பிக்கை",
+        "timestamp": "நேரம்",
+        "details": "விவரங்கள்",
+        "confidence_score_full": "நம்பிக்கை மதிப்பெண்",
+        "no_history": "📭 கணிப்பு வரலாறு கிடைக்கவில்லை. உங்கள் முதல் கணிப்பைச் செய்து தொடங்கவும்!",
+        
+        # About
+        "about_system": "🌱 பயிர் நோய் கண்டறிதல் அமைப்பு",
+        "system_description": "இந்த புத்திசாலி அமைப்பு விவசாயிகளுக்கு மேம்பட்ட இயந்திர கற்றல் தொழில்நுட்பத்தைப் பயன்படுத்தி பயிர் நோய்களை விரைவில் கண்டறிய உதவுகிறது.",
+        "key_features": "🎯 முக்கிய அம்சங்கள்",
+        "secure_auth": "🔐 பாதுகாப்பான அங்கீகாரம்",
+        "ai_detection": "🤖 AI இயக்கப்படும் கண்டறிதல்",
+        "prediction_history": "📊 கணிப்பு வரலாறு",
+        "profile_management": "👤 சுயவிவர மேலாண்மை",
+        "mobile_friendly": "📱 மொபைல் நட்பு",
+        "how_it_works": "🔬 இது எவ்வாறு செயல்படுகிறது",
+        "supported_crops": "🌾 ஆதரிக்கப்படும் பயிர்கள்",
+        "technology_stack": "💡 தொழில்நுட்ப அடுக்கு",
+        "support": "📞 ஆதரவு",
+        "copyright": "© 2024 பயிர் நோய் கண்டறிதல் அமைப்பு | AI உடன் விவசாயிகளை வலுப்படுத்துதல்",
+        
+        # Error messages
+        "invalid_credentials": "❌ தவறான மின்னஞ்சல் அல்லது கடவுச்சொல்!",
+        "fill_all_fields": "⚠️ தயவுசெய்து அனைத்து புலங்களையும் நிரப்பவும்!",
+        "passwords_no_match": "❌ கடவுச்சொற்கள் பொருந்தவில்லை!",
+        "password_too_short": "❌ கடவுச்சொல் குறைந்தது 6 எழுத்துகளாக இருக்க வேண்டும்!",
+        "email_already_registered": "❌ மின்னஞ்சல் ஏற்கனவே பதிவு செய்யப்பட்டுள்ளது! தயவுசெய்து வேறு மின்னஞ்சலைப் பயன்படுத்தவும்.",
+        "model_not_found": "❌ மாதிரி கிடைக்கவில்லை! தயவுசெய்து ஆதரவுடன் தொடர்பு கொள்ளவும்.",
+        "no_disease_classes": "❌ இந்த பயிருக்கு நோய் வகுப்புகள் கிடைக்கவில்லை!",
+        "prediction_failed": "❌ கணிப்பு தோல்வியடைந்தது",
+        "update_failed": "❌ புதுப்பிப்பு தோல்வியடைந்தது",
+        "registration_failed": "❌ பதிவு தோல்வியடைந்தது",
+        "no_crops_found": "❌ தரவுத்தளத்தில் பயிர்கள் கிடைக்கவில்லை!",
+        
+        # Success messages
+        "registration_successful": "✅ வெற்றிகரமாக பதிவு செய்யப்பட்டது",
+        "model_trained_success": "🎉 மாணவர் மாதிரி வெற்றிகரமாக பயிற்சி பெற்றது!",
+        "model_ready": "🎉 மாணவர் மாதிரி தயாராக உள்ளது!",
+        "model_already_exists": "🎉 மாதிரி ஏற்கனவே உள்ளது மற்றும் பயன்பாட்டிற்கு தயாராக உள்ளது!",
+        "please_login": "👉 தயவுசெய்து உங்கள் டாஷ்போர்டுக்கு அணுக உள்நுழையவும்.",
+        
+        # Validation messages
+        "image_validation_failed": "❌ பட சரிபார்ப்பு தோல்வியடைந்தது",
+        "invalid_image_detected": "⚠️ தவறான படம் கண்டறியப்பட்டது",
+        "image_not_plant_leaf": "பதிவேற்றப்பட்ட படம் பயிர் இலை போல தெரியவில்லை. தயவுசெய்து உறுதிப்படுத்தவும்:",
+        "ensure_plant_leaf": "✓ படம் தாவர இலையைக் காட்டுகிறது (விரும்பத்தக்கது பச்சை நிறத்துடன்)",
+        "ensure_clear_image": "✓ படம் தெளிவாகவும் நன்கு ஒளியுடனும் உள்ளது",
+        "ensure_leaf_frame": "✓ இலை பிரேமின் பெரும்பகுதியை எடுக்கிறது",
+        "ensure_no_objects": "✓ படம் மனிதர்கள், விலங்குகள் அல்லது பிற பொருட்களின் அல்ல",
+        
+        # Language selection
+        "select_language": "மொழியைத் தேர்ந்தெடுக்கவும்",
+        "language": "மொழி"
+    },
+    "kannada": {
+        # App titles and headers
+        "app_title": "🌱 ಬೆಳೆ ರೋಗ ಪತ್ತೆ ವ್ಯವಸ್ಥೆ",
+        "subtitle": "ಉತ್ತಮ ಕೃಷಿಗಾಗಿ ಸ್ಮಾರ್ಟ್ ಕೃಷಿ",
+        "dashboard_title": "🌱 ರೈತ ಡ್ಯಾಶ್‌ಬೋರ್ಡ್",
+        "registration_header": "🧑‍🌾 ರೈತ ನೋಂದಣಿ",
+        "login_header": "🔑 ಲಾಗಿನ್",
+        "signup_header": "📝 ಸೈನ್ ಅಪ್",
+        "prediction_header": "🔮 ಬೆಳೆ ರೋಗ ಮುನ್ಸೂಚನೆ",
+        "history_header": "📜 ಮುನ್ಸೂಚನೆ ಇತಿಹಾಸ",
+        "profile_header": "👤 ಪ್ರೊಫೈಲ್ ನವೀಕರಣ",
+        "about_header": "ℹ️ ವ್ಯವಸ್ಥೆಯ ಬಗ್ಗೆ",
+        
+        # Authentication
+        "welcome_back": "ಮತ್ತೆ ಸ್ವಾಗತ!",
+        "create_account": "ನಿಮ್ಮ ಖಾತೆಯನ್ನು ರಚಿಸಿ",
+        "email": "📧 ಇಮೇಲ್",
+        "password": "🔒 ಪಾಸ್‌ವರ್ಡ್",
+        "login_button": "ಲಾಗಿನ್",
+        "logout_button": "🚪 ಲಾಗ್‌ಔಟ್",
+        "full_name": "👤 ಪೂರ್ಣ ಹೆಸರು",
+        "mobile_number": "📱 ಸಂಪರ್ಕ ಸಂಖ್ಯೆ",
+        "email_id": "📧 ಇಮೇಲ್",
+        "confirm_password": "🔒 ಪಾಸ್‌ವರ್ಡ್ ಅನ್ನು ದೃಢೀಕರಿಸಿ",
+        "select_crop": "🌾 ನಿಮ್ಮ ಬೆಳೆಯನ್ನು ಆಯ್ಕೆಮಾಡಿ",
+        "register_button": "ನೋಂದಣಿ ಮಾಡಿ ಮತ್ತು ಮಾದರಿಯನ್ನು ತರಬೇತಿ ನೀಡಿ",
+        
+        # Dashboard
+        "welcome": "👋 ಸ್ವಾಗತ",
+        "profile": "👤 ಪ್ರೊಫೈಲ್",
+        "statistics": "📊 ಅಂಕಿಅಂಶಗಳು",
+        "quick_actions": "🚀 ತ್ವರಿತ ಕ್ರಿಯೆಗಳು",
+        "total_predictions": "ಒಟ್ಟು ಮುನ್ಸೂಚನೆಗಳು",
+        "model_status": "ಮಾದರಿ ಸ್ಥಿತಿ",
+        "trained": "✅ ತರಬೇತಿ ಪಡೆದಿದೆ",
+        "pending": "⏳ ಬಾಕಿಯಿದೆ",
+        "recent_predictions": "📈 ಇತ್ತೀಚಿನ ಮುನ್ಸೂಚನೆಗಳು",
+        "no_predictions": "📭 ಇನ್ನೂ ಮುನ್ಸೂಚನೆಗಳಿಲ್ಲ. ನಿಮ್ಮ ಮೊದಲ ಬೆಳೆ ರೋಗ ಮುನ್ಸೂಚನೆಯೊಂದಿಗೆ ಪ್ರಾರಂಭಿಸಿ!",
+        
+        # Navigation
+        "navigation": "ನ್ಯಾವಿಗೇಷನ್",
+        "dashboard_nav": "📊 ಡ್ಯಾಶ್‌ಬೋರ್ಡ್",
+        "predict_nav": "🔮 ರೋಗ ಮುನ್ಸೂಚನೆ",
+        "history_nav": "📜 ಇತಿಹಾಸ",
+        "profile_nav": "👤 ಪ್ರೊಫೈಲ್ ನವೀಕರಣ",
+        "about_nav": "ℹ️ ಬಗ್ಗೆ",
+        
+        # Prediction
+        "upload_image": "ಚಿತ್ರವನ್ನು ಅಪ್‌ಲೋಡ್ ಮಾಡಿ",
+        "capture_image": "ಚಿತ್ರವನ್ನು ಸೆರೆಹಿಡಿಯಿರಿ",
+        "analyze_image": "🔍 ಚಿತ್ರವನ್ನು ವಿಶ್ಲೇಷಿಸಿ",
+        "analyzing": "🔬 ಚಿತ್ರವನ್ನು ವಿಶ್ಲೇಷಿಸುತ್ತಿದೆ...",
+        "validating_image": "🔍 ಹಂತ 1/3: ಚಿತ್ರವನ್ನು ಮೌಲ್ಯೀಕರಿಸುತ್ತಿದೆ...",
+        "loading_database": "🔍 ಹಂತ 2/3: ರೋಗ ಡೇಟಾಬೇಸ್ ಲೋಡ್ ಆಗುತ್ತಿದೆ...",
+        "running_prediction": "🔍 ಹಂತ 3/3: AI ಮುನ್ಸೂಚನೆ ಚಲಿಸುತ್ತಿದೆ...",
+        "image_validated": "✅ ಚಿತ್ರ ಮೌಲ್ಯೀಕರಿಸಲ್ಪಟ್ಟಿದೆ",
+        "prediction_result": "📊 ಮುನ್ಸೂಚನೆ ಫಲಿತಾಂಶ",
+        "prediction_saved": "✅ ಮುನ್ಸೂಚನೆ ಇತಿಹಾಸದಲ್ಲಿ ಉಳಿಸಲ್ಪಟ್ಟಿದೆ!",
+        "low_confidence": "⚠️ ಕಡಿಮೆ ವಿಶ್ವಾಸ ಮುನ್ಸೂಚನೆ",
+        "uncertain_prediction": "⚠️ ಅನಿಶ್ಚಿತ ಮುನ್ಸೂಚನೆ",
+        "top_prediction": "ಅಗ್ರ ಮುನ್ಸೂಚನೆ",
+        "confidence_score": "ವಿಶ್ವಾಸ",
+        "uncertainty_score": "ಅನಿಶ್ಚಿತತೆ ಸ್ಕೋರ್",
+        "recommendation": "ಶಿಫಾರಸು",
+        "top_3_predictions": "ಅಗ್ರ 3 ಮುನ್ಸೂಚನೆಗಳು",
+        "alternative_predictions": "🔍 ಪರ್ಯಾಯ ಮುನ್ಸೂಚನೆಗಳನ್ನು ವೀಕ್ಷಿಸಿ",
+        "technical_details": "🔧 ತಾಂತ್ರಿಕ ವಿವರಗಳು",
+        "validation_metrics": "ಮೌಲ್ಯೀಕರಣ ಮೆಟ್ರಿಕ್ಸ್",
+        "green_content": "ಹಸಿರು ವಿಷಯ",
+        "skin_tone_content": "ಚರ್ಮ ಟೋನ್ ವಿಷಯ",
+        "edge_density": "ಅಂಚು ಸಾಂದ್ರತೆ",
+        "color_variance": "ಬಣ್ಣ ವ್ಯತ್ಯಾಸ",
+        "focus_score": "ಫೋಕಸ್ ಸ್ಕೋರ್",
+        "background_clutter": "ಹಿನ್ನೆಲೆ ಗೊಂದಲ",
+        "center_focus_ratio": "ಕೇಂದ್ರ ಫೋಕಸ್ ಅನುಪಾತ",
+        "checks_passed": "ತಪಾಸಣೆಗಳು ಪಾಸ್",
+        "overall_confidence": "ಒಟ್ಟಾರೆ ವಿಶ್ವಾಸ",
+        
+        # Disease information
+        "disease_type": "ರೋಗದ ಪ್ರಕಾರ",
+        "cause": "ಕಾರಣ",
+        "symptoms": "ಲಕ್ಷಣಗಳು",
+        "treatment": "ಚಿಕಿತ್ಸಾ ಶಿಫಾರಸುಗಳು",
+        "prevention": "ತಡೆಗಟ್ಟುವ ಕ್ರಮಗಳು",
+        "organic_treatment": "🌿 ಸಾವಯವ ಚಿಕಿತ್ಸೆ",
+        "chemical_treatment": "🧪 ರಾಸಾಯನಿಕ ಚಿಕಿತ್ಸೆ",
+        "visual_explanation": "🔍 ದೃಶ್ಯ ವಿವರಣೆ",
+        "heatmap_explanation": "ಚಿತ್ರದ ಯಾವ ಭಾಗಗಳು ಮುನ್ಸೂಚನೆಯನ್ನು ಪ್ರಭಾವಿಸಿದವು ಎಂಬುದನ್ನು ತೋರಿಸುವ ಹೀಟ್‌ಮ್ಯಾಪ್",
+        
+        # Profile
+        "edit_information": "ನಿಮ್ಮ ಮಾಹಿತಿಯನ್ನು ಸಂಪಾದಿಸಿ",
+        "email_cannot_change": "📧 ಭದ್ರತಾ ಕಾರಣಗಳಿಗಾಗಿ ಇಮೇಲ್ ಬದಲಾಯಿಸಲಾಗುವುದಿಲ್ಲ.",
+        "update_profile": "💾 ಪ್ರೊಫೈಲ್ ಅನ್ನು ನವೀಕರಿಸಿ",
+        "profile_updated": "✅ ಪ್ರೊಫೈಲ್ ಯಶಸ್ವಿಯಾಗಿ ನವೀಕರಿಸಲ್ಪಟ್ಟಿದೆ!",
+        "new_crop_warning": "⚠️ ಹೊಸ ಬೆಳೆ ಆಯ್ಕೆಮಾಡಲಾಗಿದೆ! ಮಾದರಿ ತರಬೇತಿ ಅಗತ್ಯವಾಗಬಹುದು.",
+        
+        # History
+        "total_predictions_count": "ಒಟ್ಟು ಮುನ್ಸೂಚನೆಗಳು",
+        "prediction_number": "#",
+        "crop": "ಬೆಳೆ",
+        "prediction": "ಮುನ್ಸೂಚನೆ",
+        "confidence": "ವಿಶ್ವಾಸ",
+        "timestamp": "ಸಮಯ",
+        "details": "ವಿವರಗಳು",
+        "confidence_score_full": "ವಿಶ್ವಾಸ ಸ್ಕೋರ್",
+        "no_history": "📭 ಮುನ್ಸೂಚನೆ ಇತಿಹಾಸ ಲಭ್ಯವಿಲ್ಲ. ನಿಮ್ಮ ಮೊದಲ ಮುನ್ಸೂಚನೆಯನ್ನು ಮಾಡಿ ಪ್ರಾರಂಭಿಸಿ!",
+        
+        # About
+        "about_system": "🌱 ಬೆಳೆ ರೋಗ ಪತ್ತೆ ವ್ಯವಸ್ಥೆ",
+        "system_description": "ಈ ಬುದ್ಧಿವಂತ ವ್ಯವಸ್ಥೆಯು ರೈತರಿಗೆ ಮುಂದುವರಿದ ಯಂತ್ರ ಕಲಿಕೆ ತಂತ್ರಜ್ಞಾನವನ್ನು ಬಳಸಿಕೊಂಡು ಬೆಳೆ ರೋಗಗಳನ್ನು ಬೇಗ ಪತ್ತೆಹಚ್ಚಲು ಸಹಾಯ ಮಾಡುತ್ತದೆ.",
+        "key_features": "🎯 ಪ್ರಮುಖ ವೈಶಿಷ್ಟ್ಯಗಳು",
+        "secure_auth": "🔐 ಸುರಕ್ಷಿತ ಪ್ರಮಾಣೀಕರಣ",
+        "ai_detection": "🤖 AI-ಚಾಲಿತ ಪತ್ತೆ",
+        "prediction_history": "📊 ಮುನ್ಸೂಚನೆ ಇತಿಹಾಸ",
+        "profile_management": "👤 ಪ್ರೊಫೈಲ್ ನಿರ್ವಹಣೆ",
+        "mobile_friendly": "📱 ಮೊಬೈಲ್ ಸ್ನೇಹಿ",
+        "how_it_works": "🔬 ಇದು ಹೇಗೆ ಕೆಲಸ ಮಾಡುತ್ತದೆ",
+        "supported_crops": "🌾 ಬೆಂಬಲಿತ ಬೆಳೆಗಳು",
+        "technology_stack": "💡 ತಂತ್ರಜ್ಞಾನ ಸ್ಟ್ಯಾಕ್",
+        "support": "📞 ಬೆಂಬಲ",
+        "copyright": "© 2024 ಬೆಳೆ ರೋಗ ಪತ್ತೆ ವ್ಯವಸ್ಥೆ | AI ಜೊತೆ ರೈತರನ್ನು ಶಕ್ತಿವಂತಗೊಳಿಸುವುದು",
+        
+        # Error messages
+        "invalid_credentials": "❌ ಅಮಾನ್ಯ ಇಮೇಲ್ ಅಥವಾ ಪಾಸ್‌ವರ್ಡ್!",
+        "fill_all_fields": "⚠️ ದಯವಿಟ್ಟು ಎಲ್ಲಾ ಫೀಲ್ಡ್‌ಗಳನ್ನು ತುಂಬಿರಿ!",
+        "passwords_no_match": "❌ ಪಾಸ್‌ವರ್ಡ್‌ಗಳು ಹೊಂದಿಕೆಯಾಗುವುದಿಲ್ಲ!",
+        "password_too_short": "❌ ಪಾಸ್‌ವರ್ಡ್ ಕನಿಷ್ಠ 6 ಅಕ್ಷರಗಳಾಗಿರಬೇಕು!",
+        "email_already_registered": "❌ ಇಮೇಲ್ ಈಗಾಗಲೇ ನೋಂದಣಿಯಾಗಿದೆ! ದಯವಿಟ್ಟು ಬೇರೆ ಇಮೇಲ್ ಬಳಸಿ.",
+        "model_not_found": "❌ ಮಾದರಿ ಕಂಡುಬಂದಿಲ್ಲ! ದಯವಿಟ್ಟು ಬೆಂಬಲದೊಂದಿಗೆ ಸಂಪರ್ಕಿಸಿ.",
+        "no_disease_classes": "❌ ಈ ಬೆಳೆಗೆ ರೋಗ ವರ್ಗಗಳು ಕಂಡುಬಂದಿಲ್ಲ!",
+        "prediction_failed": "❌ ಮುನ್ಸೂಚನೆ ವಿಫಲವಾಗಿದೆ",
+        "update_failed": "❌ ನವೀಕರಣ ವಿಫಲವಾಗಿದೆ",
+        "registration_failed": "❌ ನೋಂದಣಿ ವಿಫಲವಾಗಿದೆ",
+        "no_crops_found": "❌ ಡೇಟಾಸೆಟ್‌ನಲ್ಲಿ ಬೆಳೆಗಳು ಕಂಡುಬಂದಿಲ್ಲ!",
+        
+        # Success messages
+        "registration_successful": "✅ ಯಶಸ್ವಿಯಾಗಿ ನೋಂದಣಿಯಾಗಿದೆ",
+        "model_trained_success": "🎉 ವಿದ್ಯಾರ್ಥಿ ಮಾದರಿ ಯಶಸ್ವಿಯಾಗಿ ತರಬೇತಿ ಪಡೆದಿದೆ!",
+        "model_ready": "🎉 ವಿದ್ಯಾರ್ಥಿ ಮಾದರಿ ಸಿದ್ಧವಾಗಿದೆ!",
+        "model_already_exists": "🎉 ಮಾದರಿ ಈಗಾಗಲೇ ಅಸ್ತಿತ್ವದಲ್ಲಿದೆ ಮತ್ತು ಬಳಕೆಗೆ ಸಿದ್ಧವಾಗಿದೆ!",
+        "please_login": "👉 ದಯವಿಟ್ಟು ನಿಮ್ಮ ಡ್ಯಾಶ್‌ಬೋರ್ಡ್‌ಗೆ ಪ್ರವೇಶಿಸಲು ಲಾಗಿನ್ ಮಾಡಿ.",
+        
+        # Validation messages
+        "image_validation_failed": "❌ ಚಿತ್ರ ಮೌಲ್ಯೀಕರಣ ವಿಫಲವಾಗಿದೆ",
+        "invalid_image_detected": "⚠️ ಅಮಾನ್ಯ ಚಿತ್ರ ಪತ್ತೆಯಾಗಿದೆ",
+        "image_not_plant_leaf": "ಅಪ್‌ಲೋಡ್ ಮಾಡಿದ ಚಿತ್ರವು ಬೆಳೆ ಎಲೆಯಂತೆ ಕಾಣುವುದಿಲ್ಲ. ದಯವಿಟ್ಟು ಖಚಿತಪಡಿಸಿ:",
+        "ensure_plant_leaf": "✓ ಚಿತ್ರವು ಸಸ್ಯ ಎಲೆಯನ್ನು ತೋರಿಸುತ್ತದೆ (ಹಸಿರು ಬಣ್ಣದೊಂದಿಗೆ)",
+        "ensure_clear_image": "✓ ಚಿತ್ರವು ಸ್ಪಷ್ಟವಾಗಿ ಮತ್ತು ಚೆನ್ನಾಗಿ ಬೆಳಕಿನಲ್ಲಿ ಇದೆ",
+        "ensure_leaf_frame": "✓ ಎಲೆಯು ಫ್ರೇಮ್‌ನ ಹೆಚ್ಚಿನ ಭಾಗವನ್ನು ತೆಗೆದುಕೊಳ್ಳುತ್ತದೆ",
+        "ensure_no_objects": "✓ ಚಿತ್ರವು ಮನುಷ್ಯರು, ಪ್ರಾಣಿಗಳು ಅಥವಾ ಇತರ ವಸ್ತುಗಳದ್ದಲ್ಲ",
+        
+        # Language selection
+        "select_language": "ಭಾಷೆಯನ್ನು ಆಯ್ಕೆಮಾಡಿ",
+        "language": "ಭಾಷೆ"
+    }
+}
+
+def get_text(language, key):
+    """
+    Get translated text for a given language and key.
+    Falls back to English if translation not found.
+    """
+    language = language.lower()
+    if language in TRANSLATIONS and key in TRANSLATIONS[language]:
+        return TRANSLATIONS[language][key]
+    # Fallback to English
+    return TRANSLATIONS["english"].get(key, key)
+
+def get_available_languages():
+    """
+    Returns list of available languages.
+    """
+    return list(TRANSLATIONS.keys())
